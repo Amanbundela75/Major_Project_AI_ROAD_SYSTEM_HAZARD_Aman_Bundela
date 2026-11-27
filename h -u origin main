@@ -1,0 +1,10 @@
+[33ma52f0e5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Add location geocoding test script
+[33mc88de33[m Add road hazard detection test script
+[33md4b0c6e[m Add project dependencies
+[33m63b6c25[m Add rule-based severity classification
+[33m37d25ed[m Add geo-tagged hazard map visualization
+[33m9f79c6b[m Add road hazard model download script
+[33me429dd9[m Integrate RoadGuard AI application
+[33mfb6a655[m Add gitignore for project files
+[33m8b716f5[m Add SQLite database for hazard reports
+[33m727959a[m Add YOLO road hazard detection module
